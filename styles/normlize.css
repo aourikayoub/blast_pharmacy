@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --primary_color: #28a745;
+    --secondary_color: #0077cc;
+
+    /*
+        other colors
+    */
+    --white: #fff;
+
+}
+
+body {
+    background-color: #cebebe;
+    margin-top: 80px;
+    font-family: 'Poppins', sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    line-height: 1.6;
+    user-select: none;
+
+}
+
+header {
+    padding-top: 50px;
+    background: linear-gradient(135deg, #28a745, #0077cc);
+}
+
+nav {
+    z-index: 50;
+
+}
+
+h1 {
+    font-size: 55px !important;
+}
+
+.btn-primary {
+    /* background-color: var(--secondary_color);
+    color: var(--white);
+    padding: 10px 20px; */
+    background-color: rgb(105, 69, 15);
+    color: #ffffff;
+    text-align: center;
+    /*katkhali nas flwasst*/
+
+
+    text-decoration: none;
+    transform: translate(-50%, -80%);
+    padding: 5px 15px;
+    margin-top: 50px;
+}
+
+.nav-item {
+    margin-left: 30px;
+    text-transform: capitalize;
+    text-decoration: none;
+    color: #2c3e50;
+}
+
+.nav-item:hover {
+    color: #226fe1;
+    background-color: #00da2f;
+    border-radius: 40px;
+    padding: 0 5px;
+
+}
+
+section {
+    background-color: #e4dede;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+#why-us .why-cards {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px
+}
+
+#why-us .card {
+    width: auto;
+    background: rgb(216, 210, 210);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#contact-form {
+    background-color: #f9f9f9;
+    padding: 50px 20px;
+}
+
+.list-unstyled a:hover {
+    color: #226fe1;
+    background-color: #00da2f;
+    border-radius: 5px;
+    padding: 5px;
+   
+}
